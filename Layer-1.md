@@ -1,6 +1,6 @@
 > [Color scheme](https://github.com/RadRussianRus/sddm-slice/wiki/Color-schemes) layers: **Layer 1** • Layer 2 • Layer 3
 
-**Layer 1** has options, required by theme. That options alone can define whole color scheme.
+**Layer 1** contains options that are required by theme. They alone can define whole color scheme.
 
 ### `color_bg`
 Sets background color. It will be used in cases when image in `background` option is not set, not fills entire screen (like in `bg_mode=none`) or image has transparent background.
