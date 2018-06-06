@@ -8,6 +8,6 @@ You can use either [SVG color names](https://www.w3.org/TR/SVG/types.html#ColorK
 
 ### Current layers
 
-* **Layer 1** - color options that are mandatory.
+* **[Layer 1](https://github.com/RadRussianRus/sddm-slice/wiki/Layer-1)** - color options that are mandatory.
 * **Layer 2** - common color options.
 * **Layer 3** - colors for specific control groups.
