@@ -1,4 +1,4 @@
-> [Color scheme](https://github.com/RadRussianRus/sddm-slice/wiki/Color-schemes) layers: [Layer 1](https://github.com/RadRussianRus/sddm-slice/wiki/Layer-1) • **Layer 2** • Layer 3
+> [Color scheme](https://github.com/RadRussianRus/sddm-slice/wiki/Color-schemes) layers: [Layer 1](https://github.com/RadRussianRus/sddm-slice/wiki/Layer-1) • **Layer 2** • [Layer 3](https://github.com/RadRussianRus/sddm-slice/wiki/Layer-3)
 
 **Layer 2** gives more control on common elements.
 
