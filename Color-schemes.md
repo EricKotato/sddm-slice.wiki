@@ -20,4 +20,4 @@ Also fallback color can have "alpha component" value from 0.0 (transparent) to 1
 
 * **[Layer 1](https://github.com/RadRussianRus/sddm-slice/wiki/Layer-1)** - color options that are mandatory.
 * **[Layer 2](https://github.com/RadRussianRus/sddm-slice/wiki/Layer-2)** - common color options.
-* **Layer 3** - colors for specific control groups.
+* **[Layer 3](https://github.com/RadRussianRus/sddm-slice/wiki/Layer-3)** - colors for specific control groups.
