@@ -27,6 +27,11 @@ Input field font: password field.
 
 * Fallbacks: [`font_input_group...`](https://github.com/RadRussianRus/sddm-slice/wiki/Font-Scheme-Layer-2#font_input_group)
 
+### `font_login_input`
+Input field font: login field.
+
+* Fallbacks: [`font_input_group...`](https://github.com/RadRussianRus/sddm-slice/wiki/Font-Scheme-Layer-2#font_input_group) with `bold` exception.
+
 ### `font_placeholder`
 Placeholder font: password field placeholder.
 
