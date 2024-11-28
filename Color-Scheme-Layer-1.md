@@ -1,4 +1,4 @@
-> [Color scheme](https://github.com/EricKotato/sddm-slice/wiki/Color-scheme) layers: **Layer 1** • [Layer 2](https://github.com/EricKotato/sddm-slice/wiki/Color-Scheme-Layer-2) • [Layer 3](https://github.com/EricKotato/sddm-slice/wiki/Color-Scheme-Layer-3)
+> [Color scheme](/EricKotato/sddm-slice/wiki/Color-scheme) layers: **Layer 1** • [Layer 2](/EricKotato/sddm-slice/wiki/Color-Scheme-Layer-2) • [Layer 3](/EricKotato/sddm-slice/wiki/Color-Scheme-Layer-3)
 
 **Layer 1** contains options that are required by theme. They alone can define whole color scheme.
 
