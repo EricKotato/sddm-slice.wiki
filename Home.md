@@ -1,6 +1,6 @@
 ## Configuration
-* [Colors](https://github.com/RadRussianRus/sddm-slice/wiki/Color-Scheme)
-* [Fonts](https://github.com/RadRussianRus/sddm-slice/wiki/Font-Scheme)
+* [Colors](https://github.com/EricKotato/sddm-slice/wiki/Color-Scheme)
+* [Fonts](https://github.com/EricKotato/sddm-slice/wiki/Font-Scheme)
 
 ## Sample configs
 ### Light theme

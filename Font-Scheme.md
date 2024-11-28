@@ -26,6 +26,6 @@ If fallback is shown as "`fallback...`" it means that `fallback`'s fallback font
 
 ### Current layers
 
-* **[Layer 1](https://github.com/RadRussianRus/sddm-slice/wiki/Font-Scheme-Layer-1)** - font options that are mandatory.
-* **[Layer 2](https://github.com/RadRussianRus/sddm-slice/wiki/Font-Scheme-Layer-2)** - common font options.
-* **[Layer 3](https://github.com/RadRussianRus/sddm-slice/wiki/Font-Scheme-Layer-3)** - fonts for specific control groups.
+* **[Layer 1](https://github.com/EricKotato/sddm-slice/wiki/Font-Scheme-Layer-1)** - font options that are mandatory.
+* **[Layer 2](https://github.com/EricKotato/sddm-slice/wiki/Font-Scheme-Layer-2)** - common font options.
+* **[Layer 3](https://github.com/EricKotato/sddm-slice/wiki/Font-Scheme-Layer-3)** - fonts for specific control groups.

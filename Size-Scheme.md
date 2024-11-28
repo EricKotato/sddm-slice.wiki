@@ -14,6 +14,6 @@ If fallback is shown as "`fallback...`" it means that `fallback`'s fallback size
 
 ### Current layers
 
-* [Layer 1](https://github.com/RadRussianRus/sddm-slice/wiki/Size-Scheme-Layer-1) - size options that are mandatory.
-* [Layer 2](https://github.com/RadRussianRus/sddm-slice/wiki/Size-Scheme-Layer-2) - common size options.
-* [Layer 3](https://github.com/RadRussianRus/sddm-slice/wiki/Size-Scheme-Layer-3) - sizes for specific control groups.
+* [Layer 1](https://github.com/EricKotato/sddm-slice/wiki/Size-Scheme-Layer-1) - size options that are mandatory.
+* [Layer 2](https://github.com/EricKotato/sddm-slice/wiki/Size-Scheme-Layer-2) - common size options.
+* [Layer 3](https://github.com/EricKotato/sddm-slice/wiki/Size-Scheme-Layer-3) - sizes for specific control groups.
